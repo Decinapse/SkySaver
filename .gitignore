@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/*.py
+!/*.ps1
+!/install.cmd
+!/README.md
+!/LICENSE
+!/SECURITY.md
+!/docs/
+!/docs/*.png
+!/docs/*.mp4
+*.log
+*.gguf
+.env*
+!/.github/
+!/.github/workflows/
+!/.github/workflows/*.yml
